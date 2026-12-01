@@ -1,0 +1,89 @@
+# Project journey
+
+A dated log of how FC Team Management is planned and built: what each step covered, which tools were used, and what came out of it. It exists to show the process and tooling over time, not just the final code.
+
+Entries are in chronological order, newest at the bottom. Each one is written at the end of a milestone, so it records what actually happened rather than what was planned.
+
+## Tools at a glance
+
+| Tool | Used for | First used |
+|---|---|---|
+| Claude (Claude Code and Claude projects) | Idea evaluation, planning, drafting docs, steering implementation | 2026-11-27 |
+| `AGENTS.md` + `CLAUDE.md` | One shared instruction file for every coding agent; `CLAUDE.md` only imports it | 2026-11-27 |
+| [GitHub Spec Kit](https://github.com/github/spec-kit) 1.4.5 | Spec-driven development (SDD): constitution, specify, clarify, plan, tasks, analyze, implement, converge | 2026-11-30 |
+| Spec Kit `assess` extension 1.0.2 | Structured idea assessment before committing to an MVP (intake, research, define, shape, decide) | 2026-11-30 |
+| Claude Code project skills | Repeatable conventions, e.g. a commit message format | 2026-11-30 |
+| Git and GitHub | Version control, public portfolio repository (Apache-2.0) | 2026-11-30 |
+
+Update this table when a tool is first used. Android, Kotlin, Ktor, testing and profiling tools will be added as those phases start.
+
+## Timeline
+
+### 2026-11-27 · Project brief and agent instructions
+
+**Phase:** Ideation
+
+- Wrote the project brief: problems a local amateur team reports (squad changes, roles, formations, training intent, equipment, laundry), a product hypothesis, ranked goals, an intended order of work, and a first AI-assisted time estimate.
+- Wrote `AGENTS.md` as the single source of instructions for coding agents, pointing them at the brief and setting the first step: agree the MVP through a Spec Kit discussion before any implementation.
+
+**Tools:** Claude, Markdown
+
+**Outcome:** A written starting point that any agent or reviewer can read first.
+
+### 2026-11-30 · Idea evaluation
+
+**Phase:** Ideation
+
+- Evaluated whether the idea is worth building, and for whom. Compared it with existing products (association team apps, tactics and drill tools) and looked at who carries the adoption cost (mainly the coach).
+- Verdict: build it as a **learning-first portfolio project with one pilot team**. Learning depth (Android performance and testing, then a Kotlin backend) ranks first; wider adoption is not a goal.
+- Decided the clients stay pure native, with no shared Kotlin Multiplatform module. Clients and backend will agree on a shared API contract instead. Ktor is the preferred backend.
+
+**Tools:** Claude
+
+**Outcome:** Ranked goals in the brief, and a clear reason for each later scope decision.
+
+### 2026-11-30 · Agent setup and spec-driven workflow plan
+
+**Phase:** Setup
+
+- Added `CLAUDE.md`, which only imports `AGENTS.md`, so Claude, Codex, Gemini and other agents share one set of instructions.
+- Installed Spec Kit 1.4.5 with the Claude integration and PowerShell scripts, plus the `assess` extension.
+- Planned the SDD workflow: an `assess` pass to decide the MVP, then a project constitution, then one feature per user-visible slice, each going through specify, clarify, plan, tasks, analyze, implement and converge. Specs stay in the repository as part of the record.
+- Planned how AI fits each step: which parts an agent does and which the developer owns (design decisions, reviewing output, interpreting test and profiling results, release approval).
+
+**Tools:** Claude Code, Spec Kit, `assess` extension
+
+**Outcome:** A repeatable process ready for the first slice. The MVP itself is still to be decided.
+
+### 2026-11-30 · Repository and README
+
+**Phase:** Setup
+
+- Set up a public GitHub monorepo under the Apache-2.0 licence, with one folder per part: Android, backend, web, iOS, and design.
+- Wrote the root `README.md` as the stable vision (problem, goals, approach). Each part folder has its own README holding its status, so the root does not go stale.
+- Removed private details from the brief and committed to fictional data only.
+- Added a project skill that keeps commit messages in a consistent format.
+- First commit: "Set up the project and its spec-driven workflow".
+
+**Tools:** Git, GitHub, Claude Code project skills
+
+**Outcome:** A public repository that explains the project before any code exists.
+
+<!--
+Template for new entries. Copy it below the last entry.
+
+### YYYY-MM-DD · Short title
+
+**Phase:** Ideation | Setup | Spec | Design | Android | Backend | Web | iOS | Pilot
+
+- What was done, in one or two lines each.
+- Decisions made, and why.
+
+**Tools:** the tools used in this step
+
+**Evidence:** links to specs, PRs, test reports or measurements (optional)
+
+**Time:** elapsed days and hands-on hours (optional)
+
+**Outcome:** what exists now that did not before.
+-->

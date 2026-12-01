@@ -13,4 +13,8 @@ Start with the Spec Kit discussion. Walk through a recent match week with the us
 - Keep additional technology choices and the optional AI experiment open until the workflow calls for them. The developer owns design decisions and release approval.
 - Record actual test results, device measurements, and pilot observations when reporting outcomes. After the first Android workflow, use elapsed days and hands-on hours to revisit the estimates.
 
+## Project journey
+
+After each milestone (an assessment or Spec Kit step finished, a slice merged, a measurement or pilot result recorded, or a new tool adopted), append an entry to [JOURNEY.md](JOURNEY.md) using the template at the end of that file, and add any newly used tool to its tools table. The `journey-entry` skill does this. Keep entries factual and public-safe: no real names, places, or private links.
+
 Keep PROJECT_INSTRUCTIONS.md identical to this file when updating project instructions.

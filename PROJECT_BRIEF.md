@@ -1,6 +1,6 @@
 # FC Team Management
 
-This brief captures the idea for a football team management system based on one player's experience at a local amateur team. It is the starting point for a future Spec Kit discussion. The first MVP, its acceptance criteria, and the technology choices beyond Android and a Kotlin backend are still open. [GitHub Spec Kit](https://github.com/github/spec-kit)
+This brief captures the idea for a football team management system based on one player's experience at a local amateur team. It was the starting point for the Spec Kit assessment, which ended with a "go" in December 2026 ([decision](.specify/assessments/project-idea/decision.md)). The first slice's exact content and acceptance criteria, and the technology choices beyond Android and a Kotlin backend, are still open and are settled in each spec. [GitHub Spec Kit](https://github.com/github/spec-kit)
 
 ## Why build it?
 
@@ -33,12 +33,29 @@ What follows from this ranking:
 | Equipment | Managers need to know what equipment a drill requires and whether it is in storage. The team counts balls, cones, and other items taken to the pitch so it can notice what is missing before leaving. |
 | Laundry | Players take turns washing the kit. The team repeatedly asks who is responsible next. |
 
+## How the pilot team works today
+
+Reported by the developer and confirmed by a current player of the pilot team in December 2026.
+
+| Tool | What the team uses it for | Role for this product |
+|---|---|---|
+| BFV app | The official interface between all teams in the league: current table, players who took part in each match, league and cup scorers. | Stays. It cannot be avoided, and the product does not replace or duplicate it. |
+| SpielerPlus | Creating match and training events, thumbs-up/down attendance, and reporting illness or holiday absences. Its line-up and group-publishing features are not used. | To be replaced. The aim is one app for team updates beside the BFV app. |
+| WhatsApp | Deciding and announcing who plays in the match. | The gap the product targets. |
+| Matchday, in person | Players learn the formation only on matchday, before the match. | The gap the product targets. |
+
+What follows from this:
+
+- The decisions players need before a match (who plays, in which role and formation, and what changed) are not recorded in any app today, although SpielerPlus appears to offer line-ups and published squad groups with a push message, possibly only on Premium.
+- Replacing SpielerPlus means the product eventually needs events, attendance and absences as well. Whether the first MVP includes them or runs alongside SpielerPlus during the pilot is decided in the assessment.
+- The app is built first and shown to the team afterwards. Team demand is not a gate for building, because learning and the portfolio rank higher. Whether the coach and players adopt it is what the pilot will show.
+
 ## What the evaluation suggests
 
 - **Timing depends on the cause.** If the coach chose the squad on Tuesday and posted it on Friday, software could close the gap. If selection depended on Friday availability, players may benefit more from knowing when to expect a decision.
 - **A coach can communicate intent without promising minutes.** For example, “Be ready after halftime if we need width on the right” tells a substitute what to prepare for while leaving room for the match to change.
 - **The coach bears much of the adoption cost.** If some players cannot access the Android app, a coach may have to update both the app and WhatsApp. An Android-only trial can reveal whether players understand their instructions. Assessing whether the coach saves work depends on who can actually receive those instructions.
-- **Existing products already cover substantial ground.** The Bavarian association's app handles squad selection, formations, and official match reporting. Easy2coach offers shareable tactics and animated drills. Helping each player connect a training exercise to their own match responsibility is a plausible reason to use this product. Evidence so far comes from one team. [BFV-Team-App](https://www.bfv.de/der-bfv/digitalangebote/bfv-team-app/die-bfv-team-app) · [easy2coach tactics](https://www.easy2coach.net/en/tactics/)
+- **Existing products already cover substantial ground.** The Bavarian association's app handles squad selection, formations, and official match reporting. SpielerPlus and Spond offer line-ups that can be published to players. Easy2coach offers shareable tactics and animated drills. None of the pages checked in December 2026 shows players what changed after a late edit, set-piece responsibilities, or per-player instructions such as when a substitute should be ready. That gap, and helping each player connect a training exercise to their own match responsibility, is a plausible reason to use this product. Evidence so far comes from one team. [BFV-Team-App](https://www.bfv.de/der-bfv/digitalangebote/bfv-team-app/die-bfv-team-app) · [SpielerPlus](https://www.spielerplus.de/) · [Spond line-ups](https://help.spond.com/app/en/articles/203931-line-up-feature-for-football-matches) · [easy2coach tactics](https://www.easy2coach.net/en/tactics/)
 
 ## Engineering and career goals
 
@@ -50,16 +67,30 @@ What follows from this ranking:
 
 ## Intended order of work
 
-1. Agree on the concept and first MVP together using Spec Kit.
-2. Design the Android experience. Web and iOS design follow when those platforms enter scope.
-3. Design the platform-independent behavior, taking the future backend into account.
-4. Implement Android using mock data.
-5. Design the backend.
-6. Implement the backend in Kotlin and connect Android.
-7. Design the managers' website.
-8. Implement the managers' website.
-9. Implement the iOS application when requested.
-10. Design the players' website. Its implementation would need a separate estimate.
+Decided in the December 2026 assessment ([concept](.specify/assessments/project-idea/concept.md), Option D). The build order is a learning sequence: it builds Android depth before moving into other areas. It is not a release sequence.
+
+**Product stages**
+
+- **Stage 1, match decisions:** a bare match (opponent, date, kickoff, venue) with selection and bench, formation and position, shirt number, captain, set-piece takers, a personal note from the coach, provisional or confirmed status, and what changed for each player.
+- **Stage 2, team organisation:** full events (matches, training, series), attendance and absences, so the team can drop SpielerPlus.
+
+**Release scope:** the Android app, the Kotlin backend, the managers' (coach) website and the players' website. The app is announced to the pilot team only when all four are ready. iOS comes after the release.
+
+**Order of work**
+
+1. Assess the idea and agree on the concept using Spec Kit. *(Done, December 2026.)*
+2. Write the project constitution, then specify the first slice of stage 1.
+3. Design the Android experience and the platform-independent behavior, taking the future backend into account.
+4. Implement stage 1 on Android using mock data.
+5. **Coach checkpoint:** show selection and formation to the coach, ask what else they need and why decisions are shared when they are today, and adjust the later stages.
+6. Design and implement the Kotlin backend and connect Android.
+7. Add stage 2 (events, attendance, absences).
+8. Design and implement the managers' website.
+9. Design and implement the players' website.
+10. Announce the app to the pilot team and run the pilot.
+11. Implement the iOS application.
+
+Throughout, a friend on the pilot team reviews each stage as it takes shape and answers a few fixed questions, which are recorded.
 
 ## Working timeline with AI-led implementation
 
@@ -67,17 +98,20 @@ The planning assumption is about **10 hours per week of developer attention** fo
 
 | Milestone | Elapsed time | Evidence at that point |
 |---|---|---|
-| MVP agreed, Android designed, shared behavior defined | 2–4 weeks | The coach and developer can explain the workflow, who can publish a decision, and what each player sees when it changes. |
-| Android prototype with mock data | 6–8 weeks | The developer can demonstrate the workflow on a device, exercise a late change, and record an initial performance baseline. |
+| Concept agreed, Android designed, shared behavior defined | 2–4 weeks | The developer can explain the workflow, who can publish a decision, and what each player sees when it changes. |
+| Stage 1 Android prototype with mock data, coach checkpoint held | 6–8 weeks | The developer can demonstrate the workflow on a device, exercise a late change, and record an initial performance baseline. The coach's feedback is recorded. |
 | Android connected to the Kotlin backend | 3–4 months | A permitted user publishes a change, a second device retrieves the current decision, and the build is ready for Google Play testing. |
-| Managers' website ready and one-team pilot completed | 5–7 months | A coach can publish independently. Across roughly four match weeks, the team observes repeat use, repeated questions, and duplicate WhatsApp updates. Timing depends on actual fixtures and team participation. |
-| iOS implemented and players' website designed | 8–11 months | Android and iOS players can follow the same published decision. The player-web design reflects learning from the pilot. |
+| Stage 2, managers' website and players' website | not yet estimated | The coach publishes from the website; players follow decisions on Android or the web; events, attendance and absences replace SpielerPlus. |
+| Release announced and one-team pilot completed | not yet estimated | Across roughly four match weeks, the team observes repeat use, repeated questions, and duplicate WhatsApp updates. Timing depends on actual fixtures and team participation. |
+| iOS implemented | not yet estimated | Android, iOS and web players can follow the same published decision. |
+
+The first three rows keep the original estimates. The release now includes stage 2 and the players' website, which the earlier 5–7 month pilot estimate did not cover, so the later rows are deliberately left unestimated until the first Android workflow gives real numbers.
 
 For comparison, the earlier estimate with the developer writing most of the code was about 12 weeks to the Android prototype, 6 months to a connected backend, 9 months to the pilot, and 12–14 months for the full sequence. The AI-assisted estimate is the current working assumption. After the first Android workflow, record elapsed days and hands-on hours spent specifying, reviewing, testing, and correcting it. Use that evidence to revise the remaining dates.
 
 ## Opening the Spec Kit discussion
 
-**Candidate workflow used for estimating:** a coach publishes a squad and match responsibilities, changes an assignment, and a player can tell what changed and what is expected of them. The MVP decision remains open.
+**Candidate workflow used for estimating:** a coach publishes a squad and match responsibilities, changes an assignment, and a player can tell what changed and what is expected of them. The assessment adopted this as stage 1; the first slice's exact content is decided in its spec.
 
 - Walk through one recent match week. Which decisions were made late, which were communicated late, and what did players have to ask twice?
 - Which single problem would players care about and the coach willingly keep up to date? What would count as an improvement for each?

@@ -14,6 +14,7 @@ Entries are in chronological order, newest at the bottom. Each one is written at
 | Spec Kit `assess` extension 1.0.2 | Structured idea assessment before committing to an MVP (intake, research, define, shape, decide) | 2026-11-30 |
 | Claude Code project skills | Repeatable conventions, e.g. a commit message format | 2026-11-30 |
 | Git and GitHub | Version control, public portfolio repository (Apache-2.0) | 2026-11-30 |
+| Web search and page fetching (Claude Code) | Checking competing apps and platform rules during research, with every source cited | 2026-12-02 |
 
 Update this table when a tool is first used. Android, Kotlin, Ktor, testing and profiling tools will be added as those phases start.
 
@@ -68,6 +69,22 @@ Update this table when a tool is first used. Android, Kotlin, Ktor, testing and 
 **Tools:** Git, GitHub, Claude Code project skills
 
 **Outcome:** A public repository that explains the project before any code exists.
+
+### 2026-12-02 · Idea assessment with Spec Kit: verdict "go"
+
+**Phase:** Ideation
+
+- Ran the full `assess` pipeline on the brief: intake, research, define, shape, decide.
+- Research checked competing apps (the regional FA's team app, SpielerPlus, Spond, easy2coach). A current player on the pilot team confirmed how the team works: SpielerPlus for events and attendance, WhatsApp for selection, the formation only on matchday. No checked app shows players what changed, their role and set pieces, or the coach's intent; that became the product's focus.
+- Chose a staged build to a full release (Option D): match decisions first, then events, attendance and absences. The release is Android, Kotlin backend, coach website and players' website; iOS follows. The order is a learning sequence, not a release sequence.
+- Decided to build first and announce to the team only at release, with two earlier feedback points: a friend on the team after each stage, and the coach once selection and formation work.
+- Updated the brief with the team's current tools, the new order of work, and a timeline whose later milestones are left unestimated until the first Android workflow.
+
+**Tools:** Claude Code, Spec Kit `assess` extension, web search and page fetching through Claude Code
+
+**Evidence:** [intake](.specify/assessments/project-idea/intake.md) · [research](.specify/assessments/project-idea/research.md) · [problem](.specify/assessments/project-idea/problem.md) · [concept](.specify/assessments/project-idea/concept.md) · [decision](.specify/assessments/project-idea/decision.md)
+
+**Outcome:** A recorded "go" with a chosen concept, a fixed release scope, and a handoff for the first spec.
 
 <!--
 Template for new entries. Copy it below the last entry.

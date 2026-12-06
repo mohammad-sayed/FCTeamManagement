@@ -78,17 +78,20 @@ Decided in the December 2026 assessment ([concept](.specify/assessments/project-
 
 **Order of work**
 
+The features are split into nine slices, listed in [SLICES.md](SLICES.md).
+
 1. Assess the idea and agree on the concept using Spec Kit. *(Done, December 2026.)*
 2. Write the project constitution, then specify the first slice of stage 1.
 3. Design the Android experience and the platform-independent behavior, taking the future backend into account.
-4. Implement stage 1 on Android using mock data.
+4. Implement slices 1 and 2 (selection and formation) on Android using mock data.
 5. **Coach checkpoint:** show selection and formation to the coach, ask what else they need and why decisions are shared when they are today, and adjust the later stages.
-6. Design and implement the Kotlin backend and connect Android.
-7. Add stage 2 (events, attendance, absences).
-8. Design and implement the managers' website.
-9. Design and implement the players' website.
-10. Announce the app to the pilot team and run the pilot.
-11. Implement the iOS application.
+6. Implement slices 3 and 4 (what changed, responsibilities) on Android, which completes stage 1.
+7. Design and implement the Kotlin backend, connect Android, and add sign-in and player profiles (slice 5).
+8. Add stage 2: events, attendance and absences (slices 6 and 7).
+9. Design and implement the managers' website (slice 8).
+10. Design and implement the players' website (slice 9).
+11. Announce the app to the pilot team and run the pilot.
+12. Implement the iOS application.
 
 Throughout, a friend on the pilot team reviews each stage as it takes shape and answers a few fixed questions, which are recorded.
 

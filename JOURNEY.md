@@ -86,6 +86,23 @@ Update this table when a tool is first used. Android, Kotlin, Ktor, testing and 
 
 **Outcome:** A recorded "go" with a chosen concept, a fixed release scope, and a handoff for the first spec.
 
+### 2026-12-06 · Feature slices defined
+
+**Phase:** Spec
+
+- Split the product into nine slices, ordered by how important each problem is, what each slice depends on, and the learning sequence. A first draft followed dependencies alone; checking it against the problem definition moved "what changed for me" earlier, because it is the main gap found in existing apps.
+- Placed the coach checkpoint after slice 2, once players can see selection and formation.
+- Kept coach features out of the Android app: the coach will publish from the website. Until then, mock data will simulate changes such as a new formation.
+- Separated what belongs to a player (name, usual position, usual shirt number) from what belongs to a match (selection, position played, captain, set pieces), since the second group can change every time.
+- Corrected the problem definition: late shirt numbers came from the developer's own team, and the pilot team's numbers are fixed.
+- Outlined what slices 1–4 include and leave out, enough to start on user flows and wireframes. Each outline is reviewed again before its slice is specified. Planned from here: flows, wireframes and a theme for slices 1–4 together, then the constitution, then Spec Kit and final screens one slice at a time, so feedback can still change later slices.
+
+**Tools:** Claude Code
+
+**Evidence:** [slices](SLICES.md) · [problem definition](.specify/assessments/project-idea/problem.md)
+
+**Outcome:** An agreed build order and outlines for the first four slices. No slice is specified yet.
+
 <!--
 Template for new entries. Copy it below the last entry.
 

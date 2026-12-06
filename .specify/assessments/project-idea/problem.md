@@ -2,11 +2,14 @@
 
 - **Slug**: project-idea
 - **Created**: 2026-12-02
+- **Updated**: 2026-12-06
 - **Inputs used**: intake.md, research.md, `PROJECT_BRIEF.md` (updated 2026-12-02)
+
+> **Correction, 2026-12-06:** late shirt numbers come from the developer's own team. The pilot team's shirt numbers are fixed, so late numbers are not a pilot-team problem. Selection in WhatsApp one or two days before the match, and the formation on matchday, apply to both teams.
 
 ## Problem Statement
 
-Players of one adult amateur team in Bavaria don't have one reliable place to learn the coach's match decisions or what those decisions mean for them. Today they learn whether they're selected from WhatsApp one or two days before the match, their shirt number about an hour before kickoff, and the formation and their role only on matchday. When something changes late, they have to piece it together from chat or ask again. As a result they arrive less prepared than they could be, and the coach answers the same questions repeatedly.
+Players of one adult amateur team in Bavaria don't have one reliable place to learn the coach's match decisions or what those decisions mean for them. Today they learn whether they're selected from WhatsApp one or two days before the match, and the formation and their role only on matchday. When something changes late, they have to piece it together from chat or ask again. As a result they arrive less prepared than they could be, and the coach answers the same questions repeatedly.
 
 This matters now for two reasons. A pilot team is available. The developer also needs a real problem to anchor a learning and portfolio project in Android, a Kotlin backend and testing.
 
@@ -45,7 +48,7 @@ All baselines come from the pilot team and are currently unmeasured unless state
 **Player and coach outcomes, observed during the pilot of about four match weeks:**
 
 - **Repeated questions:** questions per match week about selection, role or changes in WhatsApp or in person. (baseline: unknown; to be counted in one match week before the pilot) [NEEDS CLARIFICATION: target reduction]
-- **When players know:** when players can see selection, formation and role, compared with kickoff. (baseline: selection 1–2 days before; shirt number about 1 hour before; formation on matchday. Source: developer and pilot-team player)
+- **When players know:** when players can see selection, formation and role, compared with kickoff. (baseline: selection 1–2 days before; formation on matchday. Source: developer and pilot-team player)
 - **Players can state their role:** the share of pilot players who can say their role and any set-piece duty before matchday. Qualitative, gathered by asking. (baseline: unknown)
 - **Coach repeat use:** match weeks in which the coach publishes decisions through the new place without being prompted, out of the pilot weeks. (baseline: 0) [NEEDS CLARIFICATION: what counts as success, e.g. 3 of 4]
 - **Duplicate posting:** match weeks in which the coach also had to post the same decision in WhatsApp. (baseline: every week, since WhatsApp is the only channel)

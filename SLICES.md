@@ -29,24 +29,35 @@ These are starting points for the user flows and wireframes. **When a slice is p
 
 ### 1. Next match and whether I'm selected
 
-One screen showing only the next match, not a calendar or a list of matches.
+One screen showing only the next match, not a calendar or a list of matches. Outline reviewed and wireframed on 2026-12-08.
 
 - **Included:**
-  - opponent, date, kickoff and venue
+  - opponent, date, kickoff, venue, home or away, and the match type (league, cup or friendly); friendlies count as matches
   - the player's own status: starting eleven, bench, not selected, or squad not announced yet
-  - the squad list, so players don't need WhatsApp to see who else is playing
-- **Not included:** other matches and training (slice 6)
+  - the squad list, shown to every player, selected or not, so nobody feels cut off from the team: names and usual shirt numbers, grouped into starting eleven and bench, with the player's own row highlighted; no positions (slice 2)
+  - when the coach last published the squad ("Updated …")
+  - "Squad not announced yet" as a full state that still shows the match details, since players see it for most of the week
+  - "No upcoming match" when nothing is scheduled; there is no time window, so a match weeks away is still shown
+  - the match stays on the screen until 120 minutes after kickoff, then the next one takes its place
+  - the last known squad when offline (moved here from slice 3), with a banner saying when the app last checked; "Couldn't load" appears only when nothing is saved yet
+  - English and German, following the device language
+- **Not included:**
+  - other matches, training and past matches (slice 6)
+  - provisional or confirmed status: early "provisional" squads could keep unselected players away from training, so it is revisited at the coach checkpoint
+  - highlighting what changed (slice 3)
+- **Engineering, from the start:** a fake remote data source that can be slow or fail, an injectable clock, CI running unit and screenshot tests, and a cold-start baseline. A debug menu, reachable from a button that works only in the debug build, switches the signed-in player, the squad state, the clock, the network and the cache, and applies preset changes.
 
 ### 2. Formation and my position
 
 - **Included:** the pitch with all eleven players, the player's own position highlighted, and the bench
+- **Idea from the slice 1 review:** a toggle between the formation and slice 1's list; the bench and the player's highlight appear in both views
 - **Not included:** editing the formation, tactics drawings
 
 ### 3. What changed for me
 
 - **Included:**
   - what is different since the player last looked, with changes that affect them first
-  - the last known version when offline
+  - compared with the version saved on the device (the offline cache itself arrives in slice 1)
   - an old notification opens the current decision
 - **Not included:** a full change history
 
@@ -62,3 +73,13 @@ One screen showing only the next match, not a calendar or a list of matches.
 - **The profile holds what stays the same; the match holds what can change.** Selection, position played, captain and set pieces belong to a match.
 - **A match can override the usual shirt number.** The pilot team's numbers are fixed, but other teams assign them for each match. Slice 2 shows the usual number; slice 4 adds the override.
 - **Players are added to the backend by the developer** until slice 8 lets the coach manage the list.
+- **Two different times.** "Updated" is when the coach last published a decision and is always shown. "Last checked" is when the app last reached the server and is shown only when offline. The app never claims to be "up to date", because without live updates it can't know.
+- **Publishing early has a cost.** Training is usually on Wednesdays and Fridays. Players who learn before training that they're not selected may skip it, so when to publish stays the coach's decision. Ask about it at the coach checkpoint.
+
+## Notes for later slices
+
+From the slice 1 review, 2026-12-08:
+
+- **Slice 6:** indoor five-a-side sessions in the winter break are team events, not matches, since the coach doesn't pick a squad for them. They're worth showing because they help physical preparation before the season restarts. Slice 6 also adds past matches and events, where details stay visible but actions are disabled.
+- **Slice 7:** availability ("Can you play?") is the first action on the next match screen. It fits the time before the squad is announced, and it is disabled once the match is over.
+- **The next match screen grows with each slice:** formation (2), what changed (3), responsibilities (4), availability (7).

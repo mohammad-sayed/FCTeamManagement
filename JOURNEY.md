@@ -15,6 +15,7 @@ Entries are in chronological order, newest at the bottom. Each one is written at
 | Claude Code project skills | Repeatable conventions, e.g. a commit message format | 2026-11-30 |
 | Git and GitHub | Version control, public portfolio repository (Apache-2.0) | 2026-11-30 |
 | Web search and page fetching (Claude Code) | Checking competing apps and platform rules during research, with every source cited | 2026-12-02 |
+| Claude Design | Low-fidelity wireframes and screen flows on a design canvas | 2026-12-08 |
 
 Update this table when a tool is first used. Android, Kotlin, Ktor, testing and profiling tools will be added as those phases start.
 
@@ -102,6 +103,22 @@ Update this table when a tool is first used. Android, Kotlin, Ktor, testing and 
 **Evidence:** [slices](SLICES.md) · [problem definition](.specify/assessments/project-idea/problem.md)
 
 **Outcome:** An agreed build order and outlines for the first four slices. No slice is specified yet.
+
+### 2026-12-08 · Slice 1 reviewed and wireframed
+
+**Phase:** Design
+
+- Reviewed the outline of slice 1 (next match and whether I'm selected) and settled its open points: who sees the squad list, the match type, when the next match moves on, the empty and offline states, and the app languages.
+- Left the provisional or confirmed status out for now. Early "provisional" squads could keep unselected players away from Friday training, so this goes to the coach checkpoint instead.
+- Moved the offline cache from slice 3 into slice 1. Building the data layer cache-first now avoids rewriting it later, and players often check the app where the signal is poor.
+- Drew the wireframe as one screen flow with nine full-size screens and the arrows between them, kept low fidelity so branding can follow.
+- Added engineering requirements to slice 1 for the learning goals: a fake data source that can be slow or fail, an injectable clock, CI with unit and screenshot tests, a cold-start baseline, and a debug menu that works only in debug builds.
+
+**Tools:** Claude (Claude projects), Claude Design
+
+**Evidence:** [slices](SLICES.md)
+
+**Outcome:** A reviewed slice 1 outline and its wireframe, ready for branding, then the constitution and the first specification.
 
 <!--
 Template for new entries. Copy it below the last entry.

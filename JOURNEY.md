@@ -120,6 +120,22 @@ Update this table when a tool is first used. Android, Kotlin, Ktor, testing and 
 
 **Outcome:** A reviewed slice 1 outline and its wireframe, ready for branding, then the constitution and the first specification.
 
+### 2026-12-08 · Brand strategy agreed
+
+**Phase:** Design
+
+- Gathered all design work in `Design/`: brand in `Brand/`, wireframes in `Wireframes/` (slice 1 exported from the canvas as PNG and HTML), final layouts and shared components in `Layout/`, and system design in `System/`.
+- Wrote the brand strategy before any visuals, following a brand-identity process from a design tutorial, so colour, type, icon and copy can be checked against it instead of chosen by taste.
+- Found the unspoken truth in the developer's own match-day experience rather than in the late squad message: players knew where they played but not what their job was. It became "When the whole team talks through the plan in one place, at the right time, nobody plays on gut feeling."
+- Agreed the mission, a vision about the joy of amateur football, three values (Clear, Together, Growth), a personality (sporty, joyful, energetic), the dressing room as the brand world, the people the brand speaks to, and a tone of voice. Dropped "Honest" and "Simple" as values because they came from features, not from problems.
+- Compared four competing apps against the three values from their public pages. None describes telling each player their job, talking the plan through, or linking training to match day.
+
+**Tools:** Claude (Claude projects), web search and page fetching
+
+**Evidence:** [brand strategy](Design/Brand/STRATEGY.md) · [brand draft](Design/Brand/README.md) · [slice 1 wireframe](Design/Wireframes/slice-01-next-match.png)
+
+**Outcome:** An agreed brand strategy. The name, mood boards, icon and palette are planned next.
+
 <!--
 Template for new entries. Copy it below the last entry.
 

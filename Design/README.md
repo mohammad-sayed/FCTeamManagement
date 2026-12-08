@@ -1,3 +1,18 @@
 # FC Team Management (Design)
 
-**Status:** Not started
+**Status:** Slice 1 wireframed; branding in progress
+
+| Folder | Holds |
+|---|---|
+| [`Brand/`](Brand/README.md) | App name, colours, typography, app icon and voice, shared by every client |
+| [`Wireframes/`](Wireframes/) | Low-fidelity screen flows, one per slice |
+| `Layout/` | Final screen layouts, one per slice, once the brand is set |
+| `System/` | Design tokens and shared components that each client maps to its own UI toolkit |
+
+Designs are drawn in Claude Design and exported here as PNG (to view) and HTML (to diff). The canvas is the editing source; re-export after each change.
+
+## Wireframes
+
+- Slice 1, next match and whether I'm selected: [PNG](Wireframes/slice-01-next-match.png) · [HTML](Wireframes/slice-01-next-match.html)
+
+All names, clubs and venues in the designs are fictional.

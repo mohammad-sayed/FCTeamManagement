@@ -18,6 +18,8 @@ Entries are in chronological order, newest at the bottom. Each one is written at
 | Claude Design | Low-fidelity wireframes and screen flows on a design canvas | 2026-12-08 |
 | Pinterest | Mood-board research for colour, logo, type and the dressing-room feel (kept out of the repository for copyright) | 2026-12-09 |
 | [TMview](https://www.tmdn.org/tmview) and RDAP lookups | Trade mark search across EU, German and other registers, and domain availability checks, before choosing the app name | 2026-12-09 |
+| Stitch | Designing the app logo, from reference logos to the interim mark | 2026-12-09 |
+| potrace | Tracing the logo image to SVG in the exact palette colours | 2026-12-09 |
 
 Update this table when a tool is first used. Android, Kotlin, Ktor, testing and profiling tools will be added as those phases start.
 
@@ -176,13 +178,13 @@ Update this table when a tool is first used. Android, Kotlin, Ktor, testing and 
 
 - Compared display typefaces on the wordmark and a match card: four directions first, then six condensed faces. Chose **Big Shoulders Display**, which is bold, inspired by stadium signage and free under the SIL Open Font License. Body text stays in each platform's system font.
 - Brought a personal logo skill into the project as `logo-branding`, covering brief, concepts, tests and export, and wrote a logo brief from the brand strategy.
-- Sketched seven rounds of logo concepts in black and white first, then on the primary colour. Early rounds were too thin and generic. The direction became clear from the reference logos: one heavy letter, solid on a bright flat colour, with one football story cut into it.
+- Designed the logo with Stitch, following the pattern of the reference logos: one heavy letter, solid on a bright flat colour, with one football story cut into it.
 - Ran the skill's tests on the favourite (blur, greyscale, inverted, one colour, small sizes, context, lookalike). It passed on form but lost its detail below 32 px, which led to a plan for a responsive logo with a simpler small version.
 - Chose an interim logo, a heavy K with a footballer cut out of it, so the work can carry on. The final logo still needs a vector redraw, a small-size version and a recall test.
 
-**Tools:** Claude (Claude projects), `logo-branding` skill, Google Fonts, headless Chrome for rendering the sketches, an AI image generator for reference images
+**Tools:** Claude (Claude projects), `logo-branding` skill, Google Fonts, Stitch for designing the logo, headless Chrome for rendering the type comparisons, potrace for tracing the logo to SVG
 
-**Evidence:** [brand draft](Design/Brand/README.md) · [typography options](Design/Brand/Typography-exploration/) · [logo brief](Design/Brand/Logo/BRIEF.md) · [logo sketches](Design/Brand/Logo/Sketches/)
+**Evidence:** [brand draft](Design/Brand/README.md) · [typography options](Design/Brand/Typography-exploration/) · [logo brief](Design/Brand/Logo/BRIEF.md)
 
 **Outcome:** A decided display typeface and an interim logo. The final logo and the voice come next.
 

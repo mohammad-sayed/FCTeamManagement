@@ -46,7 +46,7 @@ Before it becomes final:
 - Run the 5-second recall test with a few teammates.
 - Check it inside the Android adaptive icon safe zone (66 of 108 dp), as a single colour for Android themed icons and iOS dark and tinted icons, as a 16 px web favicon, and as the wordmark in a wide web header.
 
-The process follows the `logo-branding` skill. Brief: [Logo/BRIEF.md](Logo/BRIEF.md). Rounds of sketches and the test results: [Logo/Sketches](Logo/Sketches/).
+The logo was designed with Stitch, following the `logo-branding` skill and its brief: [Logo/BRIEF.md](Logo/BRIEF.md).
 
 ## Voice
 

@@ -12,7 +12,7 @@ Entries are in chronological order, newest at the bottom. Each one is written at
 | `AGENTS.md` + `CLAUDE.md` | One shared instruction file for every coding agent; `CLAUDE.md` only imports it | 2026-11-27 |
 | [GitHub Spec Kit](https://github.com/github/spec-kit) 1.4.5 | Spec-driven development (SDD): constitution, specify, clarify, plan, tasks, analyze, implement, converge | 2026-11-30 |
 | Spec Kit `assess` extension 1.0.2 | Structured idea assessment before committing to an MVP (intake, research, define, shape, decide) | 2026-11-30 |
-| Claude Code project skills | Repeatable conventions, e.g. a commit message format | 2026-11-30 |
+| Claude Code project skills (custom) | Repeatable conventions written for this project and run by the agent: `commit-message-format` keeps every commit in a title, Reasoning, Resolution format; `journey-entry` (added 2026-12-01) drafts each entry of this log from the git history and the step's files. The `speckit-*` skills come with Spec Kit | 2026-11-30 |
 | Git and GitHub | Version control, public portfolio repository (Apache-2.0) | 2026-11-30 |
 | Web search and page fetching (Claude Code) | Checking competing apps and platform rules during research, with every source cited | 2026-12-02 |
 | Claude Design | Low-fidelity wireframes and screen flows on a design canvas | 2026-12-08 |

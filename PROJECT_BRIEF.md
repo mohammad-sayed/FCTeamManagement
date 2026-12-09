@@ -1,4 +1,4 @@
-# FC Team Management
+# Kicksight
 
 This brief captures the idea for a football team management system based on one player's experience at a local amateur team. It was the starting point for the Spec Kit assessment, which ended with a "go" in December 2026 ([decision](.specify/assessments/project-idea/decision.md)). The first slice's exact content and acceptance criteria, and the technology choices beyond Android and a Kotlin backend, are still open and are settled in each spec. [GitHub Spec Kit](https://github.com/github/spec-kit)
 

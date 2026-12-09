@@ -1,6 +1,6 @@
 # Project journey
 
-A dated log of how FC Team Management is planned and built: what each step covered, which tools were used, and what came out of it. It exists to show the process and tooling over time, not just the final code.
+A dated log of how Kicksight is planned and built: what each step covered, which tools were used, and what came out of it. It exists to show the process and tooling over time, not just the final code.
 
 Entries are in chronological order, newest at the bottom. Each one is written at the end of a milestone, so it records what actually happened rather than what was planned.
 

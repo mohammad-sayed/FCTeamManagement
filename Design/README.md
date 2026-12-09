@@ -1,4 +1,4 @@
-# FC Team Management (Design)
+# Kicksight (Design)
 
 **Status:** Slice 1 wireframed; colours decided, rest of the brand in progress
 

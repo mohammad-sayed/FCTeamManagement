@@ -1,4 +1,4 @@
-# FC Team Management
+# Kicksight
 
 Football team app where coaches publish squad decisions once and players see what changed and how it affects their role.
 
@@ -37,10 +37,10 @@ Each part has its own README with its current status.
 
 | Part | Folder |
 |---|---|
-| Android app | [`FCTeamManagementAndroid/`](FCTeamManagementAndroid/README.md) |
-| Backend | [`FCTeamManagementBackend/`](FCTeamManagementBackend/README.md) |
-| Web app | [`FCTeamManagementWeb/`](FCTeamManagementWeb/README.md) |
-| iOS app | [`FCTeamManagementiOS/`](FCTeamManagementiOS/README.md) |
+| Android app | [`KicksightAndroid/`](KicksightAndroid/README.md) |
+| Backend | [`KicksightBackend/`](KicksightBackend/README.md) |
+| Web app | [`KicksightWeb/`](KicksightWeb/README.md) |
+| iOS app | [`KicksightiOS/`](KicksightiOS/README.md) |
 | Design | [`Design/`](Design/README.md) |
 
 Spec Kit configuration and templates live in `.specify/`.

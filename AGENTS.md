@@ -1,4 +1,4 @@
-# FC Team Management
+# Kicksight
 
 Read [the project brief](PROJECT_BRIEF.md) before proposing changes. It records the team's reported problems, the product hypothesis, the intended delivery sequence, and the assumptions behind the estimates.
 

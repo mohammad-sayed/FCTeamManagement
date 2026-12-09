@@ -16,6 +16,7 @@ Entries are in chronological order, newest at the bottom. Each one is written at
 | Git and GitHub | Version control, public portfolio repository (Apache-2.0) | 2026-11-30 |
 | Web search and page fetching (Claude Code) | Checking competing apps and platform rules during research, with every source cited | 2026-12-02 |
 | Claude Design | Low-fidelity wireframes and screen flows on a design canvas | 2026-12-08 |
+| Pinterest | Mood-board research for colour, logo, type and the dressing-room feel (kept out of the repository for copyright) | 2026-12-09 |
 
 Update this table when a tool is first used. Android, Kotlin, Ktor, testing and profiling tools will be added as those phases start.
 
@@ -135,6 +136,22 @@ Update this table when a tool is first used. Android, Kotlin, Ktor, testing and 
 **Evidence:** [brand strategy](Design/Brand/STRATEGY.md) · [brand draft](Design/Brand/README.md) · [slice 1 wireframe](Design/Wireframes/slice-01-next-match.png)
 
 **Outcome:** An agreed brand strategy. The name, mood boards, icon and palette are planned next.
+
+### 2026-12-09 · Colour palette decided
+
+**Phase:** Design
+
+- Audited the icons and screens of four competing apps on a private canvas. Green is the category colour, condensed capitals are everywhere, and none shows the warmth of football or the dressing room. The screenshots stay private for copyright reasons; only these conclusions are kept.
+- Collected mood-board references on Pinterest, ignored by git for the same reason. Black with neon felt too aggressive for joyful amateur football, blue felt cold, and neon green is a trend in sport and banking apps.
+- Tried palettes on the same match-day screen: tangerine read as a warning, sunflower was better, and a green-leaning yellow won in a playground where every colour could be changed live, in light and dark mode.
+- Decided: primary #CDDC39, paired with black for the logo; pitch #2E4A3B, fixed for formation and tactics boards; white and black backgrounds with generous white space; player status shown by fill strength, icon and label, never by hue alone.
+- Refined the match-day screen on the way: the opponent leads the header, the player's own spot is a primary ring that still shows over a profile photo, and a confirm-only button is neutral, keeping the primary for real actions.
+
+**Tools:** Claude (Claude projects), Claude Design, Pinterest
+
+**Evidence:** [colour tokens](Design/Brand/COLORS.md) · [colour exploration](Design/Brand/Colour-exploration/README.md)
+
+**Outcome:** A decided colour palette with light and dark tokens. The name, typography and logo come next.
 
 <!--
 Template for new entries. Copy it below the last entry.

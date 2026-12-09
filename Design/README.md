@@ -1,6 +1,6 @@
 # FC Team Management (Design)
 
-**Status:** Slice 1 wireframed; branding in progress
+**Status:** Slice 1 wireframed; colours decided, rest of the brand in progress
 
 | Folder | Holds |
 |---|---|
@@ -14,5 +14,9 @@ Designs are drawn in Claude Design and exported here as PNG (to view) and HTML (
 ## Wireframes
 
 - Slice 1, next match and whether I'm selected: [PNG](Wireframes/slice-01-next-match.png) · [HTML](Wireframes/slice-01-next-match.html)
+
+## Brand
+
+- Colours: [tokens](Brand/COLORS.md) · [how they were chosen](Brand/Colour-exploration/README.md)
 
 All names, clubs and venues in the designs are fictional.

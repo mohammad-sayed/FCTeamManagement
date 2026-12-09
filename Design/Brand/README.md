@@ -1,6 +1,6 @@
 # Brand
 
-**Status:** Draft. Nothing below is decided yet. Every choice here is checked against the agreed [brand strategy](STRATEGY.md).
+**Status:** Draft. Colour is decided; name, type, icon and voice are not. Every choice here is checked against the agreed [brand strategy](STRATEGY.md).
 
 The brand is defined once, independent of platform. Android maps it to a Material 3 theme, iOS to its asset catalog and system styles, and the web to CSS variables.
 
@@ -16,9 +16,12 @@ Before the name is final: trademark search (DPMA, EUIPO; classes 9 and 41), doma
 
 ## Colour
 
-- Status colours come first, as semantic tokens: starting eleven, bench, not selected, squad not announced, offline. Colour is never the only signal; each status also has a label or icon.
-- Brand palette direction: deep ink navy primary and a warm amber accent. No green brand colour (every pitch app uses it, and it would compete with "starting"); red is kept for errors.
-- One fixed palette on every platform: Android dynamic colour is off. Light and dark themes both meet WCAG AA contrast.
+Decided 9 Dec 2026. Full token list: [COLORS.md](COLORS.md).
+
+- Primary #CDDC39, paired with black for the logo. Pitch #2E4A3B, also an option for the logo.
+- White background in light mode, black in dark mode, with plenty of white space.
+- Status colours are semantic tokens built from the primary (starting = solid, bench = outline, not selected = warm grey). Colour is never the only signal; each status also has a label and an icon.
+- One fixed palette on every platform: Android dynamic colour is off.
 - The pilot club's real crest and colours stay out of this repository; the brand has to sit neutrally beside any club's colours.
 
 ## Typography

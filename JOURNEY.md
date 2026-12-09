@@ -12,11 +12,12 @@ Entries are in chronological order, newest at the bottom. Each one is written at
 | `AGENTS.md` + `CLAUDE.md` | One shared instruction file for every coding agent; `CLAUDE.md` only imports it | 2026-11-27 |
 | [GitHub Spec Kit](https://github.com/github/spec-kit) 1.4.5 | Spec-driven development (SDD): constitution, specify, clarify, plan, tasks, analyze, implement, converge | 2026-11-30 |
 | Spec Kit `assess` extension 1.0.2 | Structured idea assessment before committing to an MVP (intake, research, define, shape, decide) | 2026-11-30 |
-| Claude Code project skills (custom) | Repeatable conventions written for this project and run by the agent: `commit-message-format` keeps every commit in a title, Reasoning, Resolution format; `journey-entry` (added 2026-12-01) drafts each entry of this log from the git history and the step's files. The `speckit-*` skills come with Spec Kit | 2026-11-30 |
+| Claude Code project skills (custom) | Repeatable conventions written for this project and run by the agent: `commit-message-format` keeps every commit in a title, Reasoning, Resolution format; `journey-entry` (added 2026-12-01) drafts each entry of this log from the git history and the step's files. `logo-branding` (added 2026-12-09) takes a logo from brief to a tested, exported mark, wordmark, app icon and favicon, following Satori Graphics' logo design guides. The `speckit-*` skills come with Spec Kit | 2026-11-30 |
 | Git and GitHub | Version control, public portfolio repository (Apache-2.0) | 2026-11-30 |
 | Web search and page fetching (Claude Code) | Checking competing apps and platform rules during research, with every source cited | 2026-12-02 |
 | Claude Design | Low-fidelity wireframes and screen flows on a design canvas | 2026-12-08 |
 | Pinterest | Mood-board research for colour, logo, type and the dressing-room feel (kept out of the repository for copyright) | 2026-12-09 |
+| [TMview](https://www.tmdn.org/tmview) and RDAP lookups | Trade mark search across EU, German and other registers, and domain availability checks, before choosing the app name | 2026-12-09 |
 
 Update this table when a tool is first used. Android, Kotlin, Ktor, testing and profiling tools will be added as those phases start.
 
@@ -152,6 +153,38 @@ Update this table when a tool is first used. Android, Kotlin, Ktor, testing and 
 **Evidence:** [colour tokens](Design/Brand/COLORS.md) · [colour exploration](Design/Brand/Colour-exploration/README.md)
 
 **Outcome:** A decided colour palette with light and dark tokens. The name, typography and logo come next.
+
+### 2026-12-09 · App name decided: Kicksight
+
+**Phase:** Design
+
+- Named the app **Kicksight**: *kick* plus *insight*, the moment a player understands their job before kickoff. It comes from the brand story: a decision made in your head before kickoff is one you can act on faster.
+- Set the rules while dropping candidates: the name must feel like *before* the match (Matchbrief read like a report after it), carry the values, work in English and German, and be free to use. Common words (Strategy, Insight, Compact) were dropped as impossible to protect, and taken names (Hattrick, PlaySync, Playwise, HuddleUp, Matchplan) were dropped after checking the stores and trade mark records.
+- Compared three finalists, Tunnel, Prekick and Kicksight, on the values, the before-kickoff feel, both languages, availability, store search and icon potential.
+- Checked Kicksight before deciding: no live trade mark in TMview (four similar marks, all ended or expired, none in the EU or Germany); kicksight.app and kicksight.de unregistered, kicksight.com taken; the Facebook handle is taken by an unrelated studio.
+- Kept a note for the logo: try a motif of three for the three values.
+
+**Tools:** Claude (Claude projects), web search and page fetching, TMview and RDAP lookups
+
+**Evidence:** [brand draft](Design/Brand/README.md)
+
+**Outcome:** A decided app name. Typography and the logo come next.
+
+### 2026-12-09 · Typography chosen and interim logo
+
+**Phase:** Design
+
+- Compared display typefaces on the wordmark and a match card: four directions first, then six condensed faces. Chose **Big Shoulders Display**, which is bold, inspired by stadium signage and free under the SIL Open Font License. Body text stays in each platform's system font.
+- Brought a personal logo skill into the project as `logo-branding`, covering brief, concepts, tests and export, and wrote a logo brief from the brand strategy.
+- Sketched seven rounds of logo concepts in black and white first, then on the primary colour. Early rounds were too thin and generic. The direction became clear from the reference logos: one heavy letter, solid on a bright flat colour, with one football story cut into it.
+- Ran the skill's tests on the favourite (blur, greyscale, inverted, one colour, small sizes, context, lookalike). It passed on form but lost its detail below 32 px, which led to a plan for a responsive logo with a simpler small version.
+- Chose an interim logo, a heavy K with a footballer cut out of it, so the work can carry on. The final logo still needs a vector redraw, a small-size version and a recall test.
+
+**Tools:** Claude (Claude projects), `logo-branding` skill, Google Fonts, headless Chrome for rendering the sketches, an AI image generator for reference images
+
+**Evidence:** [brand draft](Design/Brand/README.md) · [typography options](Design/Brand/Typography-exploration/) · [logo brief](Design/Brand/Logo/BRIEF.md) · [logo sketches](Design/Brand/Logo/Sketches/)
+
+**Outcome:** A decided display typeface and an interim logo. The final logo and the voice come next.
 
 <!--
 Template for new entries. Copy it below the last entry.

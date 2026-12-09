@@ -1,18 +1,20 @@
 # Brand
 
-**Status:** Draft. Colour is decided; name, type, icon and voice are not. Every choice here is checked against the agreed [brand strategy](STRATEGY.md).
+**Status:** Draft. Name, colour and type are decided; the logo is interim; voice is open. Every choice here is checked against the agreed [brand strategy](STRATEGY.md).
 
 The brand is defined once, independent of platform. Android maps it to a Material 3 theme, iOS to its asset catalog and system styles, and the web to CSS variables.
 
 ## Name
 
-Shortlist:
+Decided 9 Dec 2026: **Kicksight**.
 
-- **Matchbrief** (recommended). In English a *brief* is the instructions before a match; in German a *Brief* is a letter, here from the coach. The two words are pronounced the same. It is a distinctive name, so search visibility comes from the store title and subtitle, e.g. "Aufstellung & Kader".
-- **Aufgestellt** ("picked for the lineup"). Clear to German players, hard to say in English, covers selection only, and probably too descriptive to register as a trademark.
-- Already taken by other apps or companies: Teamsheet, Squadline, Squadcast, Kader 1.
+- *Kick* plus *insight*: the moment a player understands their job before kickoff. It traces back to the story in the strategy: a decision made in your head before kickoff is one you can act on faster. It carries **Clear** most strongly.
+- Works in English and German, and is unique in both app stores.
+- Checked 9 Dec 2026: no live trade mark named Kicksight in TMview (similar marks are ended or expired, none in the EU or Germany). kicksight.app and kicksight.de were unregistered; kicksight.com is taken. The Facebook handle is taken by an unrelated studio; Instagram and TikTok are still to check.
+- Known risk: it sounds a little like Amazon QuickSight, a data tool in another field.
+- Other finalists: Tunnel and Prekick.
 
-Before the name is final: trademark search (DPMA, EUIPO; classes 9 and 41), domains (.de, .app, .com), GitHub and social handles.
+Logo note: try a motif of three for the three values (Clear, Together, Growth).
 
 ## Colour
 
@@ -26,13 +28,25 @@ Decided 9 Dec 2026. Full token list: [COLORS.md](COLORS.md).
 
 ## Typography
 
+Decided 9 Dec 2026. Options compared: [Typography-exploration](Typography-exploration/).
+
+- Display font: **Big Shoulders Display** (bold, all caps), for the wordmark, headings, opponent names, status banners and shirt numbers. Inspired by stadium and city signage: sporty and bold. Free under the SIL Open Font License, so it ships on Android, iOS and the web.
 - Body text uses each platform's system font: Roboto on Android, SF Pro on iOS, the system font stack on the web.
-- One shared condensed display font for shirt numbers and headings, e.g. Barlow Condensed (SIL Open Font License).
+- Display type is for short text only; anything longer than a line is body text.
 
-## App icon
+## App icon and logo
 
-- Idea: a folded note whose flap draws the centre-circle arc, a coach's message and a pitch in one shape.
-- It must work as a single colour for Android themed icons and iOS dark and tinted icons, and as a 16 px web favicon and a wordmark in a wide web header.
+**Interim logo** (chosen 9 Dec 2026, until the final one is drawn): [Logo/kicksight-logo-interim.png](Logo/kicksight-logo-interim.png). It is a heavy black italic K on the primary colour, with a footballer and the ball cut out of the letter. Wordmark: KICKSIGHT in Big Shoulders Display.
+
+Before it becomes final:
+
+- Redraw it as a clean vector (SVG). The interim file is a raster image with uneven edges.
+- Make a simpler version for small sizes. The player gets lost below 32 px, so use the K alone (maybe with the ball) for the favicon and notification icon.
+- Make it clearly our own. A footballer cut into a letter or number is a common idea in sports logos.
+- Run the 5-second recall test with a few teammates.
+- Check it inside the Android adaptive icon safe zone (66 of 108 dp), as a single colour for Android themed icons and iOS dark and tinted icons, as a 16 px web favicon, and as the wordmark in a wide web header.
+
+The process follows the `logo-branding` skill. Brief: [Logo/BRIEF.md](Logo/BRIEF.md). Rounds of sketches and the test results: [Logo/Sketches](Logo/Sketches/).
 
 ## Voice
 
